@@ -1,0 +1,14 @@
+x=5
+y=22.5
+z='k'
+a=5-4j
+b=False
+c='''bfdfliejfbcjkbakja'
+dhufgefuwehfeh
+ hfkhkfdkfkl'''
+print(type(x))
+print(type(y))
+print(type(z))
+print(type(a))
+print(type(b))
+print(type(c))
